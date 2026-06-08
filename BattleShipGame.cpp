@@ -40,7 +40,7 @@ void BattleShipGame::GamePlay()
 
 void BattleShipGame::PrintState()
 {
-	map.PrintOriginMap();
+	//map.PrintOriginMap();
 	map.PrintCurrentMap();
 	printf("Turns left: %d\n", LeftTurn);
 	printf("Enemy ships remaining: %d\n", AliveShipCount);
